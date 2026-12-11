@@ -122,7 +122,7 @@ https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/dark.
 
 The Android release APK will be available in the project's GitHub Releases section.
 
-**Download:** Add your GitHub Release link here.
+**Download:** https://github.com/anasasif3841-source/StudyBuddy-AI/releases.
 
 ## 🎥 Demo Video
 
