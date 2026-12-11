@@ -113,8 +113,8 @@ Backend repository and configuration should be maintained separately from the pu
 Application screenshots will be added here.
 
 | Light Mode | Dark Mode |
-|---|---|
-| Add light mode screenshot | Add dark mode screenshot |
+|---|
+| Screenshort/light.JPG | Screenshort/dark.JPG |
 
 ## 📦 Download APK
 
