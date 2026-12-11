@@ -114,7 +114,7 @@ Application screenshots will be added here.
 
 | Light Mode | Dark Mode |
 |---|
-| Screenshort/light.JPG | Screenshort/dark.JPG |
+|https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/light.JPG | https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/dark.JPG|
 
 ## 📦 Download APK
 
@@ -141,13 +141,10 @@ The objective of StudyBuddy AI is to provide students with an accessible and int
 
 ## 👨‍💻 Developer
 
-**StudyBuddy AI**
+**muhmmad anas**
 
 Developed using Flutter, Dart, Firebase, Cloudflare Workers, and Google Gemini AI.
 
-## 📄 License
-
-This project is intended for educational and learning purposes. Add a license file if you plan to distribute it under a specific open-source license.
 
 ---
 
