@@ -114,7 +114,9 @@ Application screenshots will be added here.
 
 | Light Mode | Dark Mode |
 |---|
-|https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/light.JPG | https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/dark.JPG|
+|https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/light.JPG 
+|
+https://github.com/anasasif3841-source/StudyBuddy-AI/blob/main/Screenshort/dark.JPG|
 
 ## 📦 Download APK
 
